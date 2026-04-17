@@ -317,6 +317,7 @@ impl TranscriptionManager {
                 LoadedEngine::SenseVoice(e) => e,
                 LoadedEngine::GigaAM(e) => e,
                 LoadedEngine::Canary(e) => e,
+                LoadedEngine::Cohere(e) => e,
             };
             f(model_ref)
         }));
